@@ -1,6 +1,6 @@
 {
-    "aws_access_key": "AKIAQSS3YGLCBUD4NCGW",
-    "aws_secret_key": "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",
+    "aws_access_key": "XXXX",
+    "aws_secret_key": "XXXX",
     "region": "us-east-1",
     "source_ami": "ami-020cba7c55df1f615",
     "instance_type": "t2.micro",
